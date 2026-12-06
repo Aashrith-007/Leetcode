@@ -11,12 +11,13 @@
  */
 class Solution {
 public:
-    bool check(TreeNode *r,long mi,long ma){
+    bool ist(TreeNode *r,long mi,long ma){
         if (!r) return true;
         if (r->val<=mi || r->val>=ma) return false;
-        return check(r->left,mi,r->val) && check(r->right,r->val,ma);
+        return (ist(r->left,mi,r->val) && ist(r->right,r->val,ma));
     }
     bool isValidBST(TreeNode* root) {
-        return check(root,LONG_MIN,LONG_MAX);
+        if (!root) return true;
+        return ist(root,LONG_MIN,LONG_MAX);
     }
 };
