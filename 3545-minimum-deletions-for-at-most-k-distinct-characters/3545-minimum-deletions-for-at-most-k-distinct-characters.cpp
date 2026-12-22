@@ -6,18 +6,14 @@ public:
        for (int i=0;i<n;i++){
             mp[s[i]]++;
        }
+       if (mp.size()<k) return 0;
+       vector<int> freq;
+       for (auto& [ch,f]:mp ) freq.push_back(f);
+       sort(freq.begin(),freq.end());
        int c=0;
-       while (mp.size()>k){
-        char mi='$';
-        int ma=INT_MAX;
-       for (auto it=mp.begin();it!=mp.end();it++){
-            if(it->second<ma){
-                ma=it->second;
-                mi=it->first;
-            }
-       }
-       c+=ma;
-       mp.erase(mi);
+       int tr=freq.size()-k;
+       for (int i=0;i<tr;i++){
+            c+=freq[i];
        }
        return c;
     }
