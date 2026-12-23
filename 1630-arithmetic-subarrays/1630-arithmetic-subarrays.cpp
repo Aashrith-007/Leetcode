@@ -5,13 +5,9 @@ public:
         int m=l.size();
         vector<bool> re;
         for (int i=0;i<m;i++){
-            unordered_set<int> sn;
             int mi=INT_MAX,ma=INT_MIN;
-            for (int j=l[i];j<=r[i];j++){
-                mi=min(nums[j],mi);
-                ma=max(nums[j],ma);
-                sn.insert(nums[j]);
-            }
+            auto [mit,mat]=minmax_element(nums.begin()+l[i],nums.begin()+r[i]+1);
+            mi=*mit,ma=*mat;
             if (ma==mi){
                 re.push_back(true);
                 continue;
@@ -23,11 +19,18 @@ public:
             }
             int d=(ma-mi)/(len-1);
             bool res=true;
-            for (int j=mi+d;j<ma;j+=d){
-                if (sn.find(j)==sn.end()){
+            vector<bool>sn(len,false);
+            for (int j=l[i];j<=r[i];j++){
+                if ((nums[j]-mi)%d!=0){
                     res=false;
                     break;
                 }
+                int ind=(nums[j]-mi)/d;
+                if (sn[ind]){
+                    res=false;
+                    break;
+                }
+                sn[ind]=true;
             }
             re.push_back(res);
 
