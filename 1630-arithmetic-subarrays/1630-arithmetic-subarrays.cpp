@@ -5,26 +5,14 @@ public:
         int m=l.size();
         vector<bool> re;
         for (int i=0;i<m;i++){
-            unordered_set<int> sn;
-            int mi=INT_MAX,ma=INT_MIN;
+            vector<int> s;
             for (int j=l[i];j<=r[i];j++){
-                mi=min(nums[j],mi);
-                ma=max(nums[j],ma);
-                sn.insert(nums[j]);
+                s.push_back(nums[j]);
             }
-            if (ma==mi){
-                re.push_back(true);
-                continue;
-            }
-            int len=r[i]-l[i]+1;
-            if ((ma-mi)%(len-1)!=0){
-                re.push_back(false);
-                continue;
-            }
-            int d=(ma-mi)/(len-1);
+            sort(s.begin(),s.end());
             bool res=true;
-            for (int j=mi+d;j<ma;j+=d){
-                if (sn.find(j)==sn.end()){
+            for (int k=1;k<s.size()-1;k++){
+                if (s[k+1]-s[k]!=s[k]-s[k-1]){
                     res=false;
                     break;
                 }
