@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Aashrith-007/Leetcode/tree/master/0031-next-permutation) |
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0867-transpose-matrix](https://github.com/Aashrith-007/Leetcode/tree/master/0867-transpose-matrix) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/Aashrith-007/Leetcode/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
