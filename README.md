@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aashrith-007/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0867-transpose-matrix](https://github.com/Aashrith-007/Leetcode/tree/master/0867-transpose-matrix) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
 ## Matrix
@@ -49,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/Aashrith-007/Leetcode/tree/master/0867-transpose-matrix) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
