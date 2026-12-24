@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/Aashrith-007/Leetcode/tree/master/0118-pascals-triangle) |
 | [1143-longest-common-subsequence](https://github.com/Aashrith-007/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Aashrith-007/Leetcode/tree/master/0031-next-permutation) |
+| [0118-pascals-triangle](https://github.com/Aashrith-007/Leetcode/tree/master/0118-pascals-triangle) |
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0867-transpose-matrix](https://github.com/Aashrith-007/Leetcode/tree/master/0867-transpose-matrix) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
