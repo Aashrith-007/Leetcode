@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aashrith-007/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -34,12 +35,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aashrith-007/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aashrith-007/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
@@ -47,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Aashrith-007/Leetcode/tree/master/0031-next-permutation) |
 | [0118-pascals-triangle](https://github.com/Aashrith-007/Leetcode/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0867-transpose-matrix](https://github.com/Aashrith-007/Leetcode/tree/master/0867-transpose-matrix) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
@@ -82,4 +86,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
