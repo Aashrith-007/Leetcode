@@ -60,4 +60,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Aashrith-007/Leetcode/tree/master/0031-next-permutation) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aashrith-007/Leetcode/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aashrith-007/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
