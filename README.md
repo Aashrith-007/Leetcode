@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aashrith-007/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aashrith-007/Leetcode/tree/master/0001-two-sum) |
 | [0031-next-permutation](https://github.com/Aashrith-007/Leetcode/tree/master/0031-next-permutation) |
 | [0118-pascals-triangle](https://github.com/Aashrith-007/Leetcode/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
