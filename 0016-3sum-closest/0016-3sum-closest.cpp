@@ -5,7 +5,7 @@ public:
         sort(nums.begin(),nums.end());
         int mi=INT_MAX;
         int ans=-1;
-        for (int i=0;i<n-1;i++){
+        for (int i=0;i<n-2;i++){
             if (i>0 && nums[i]==nums[i-1]) continue;
             int j=i+1;
             int k=n-1;
