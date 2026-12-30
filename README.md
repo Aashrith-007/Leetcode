@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Aashrith-007/Leetcode/tree/master/1143-longest-common-subsequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aashrith-007/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aashrith-007/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Aashrith-007/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aashrith-007/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aashrith-007/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Aashrith-007/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Aashrith-007/Leetcode/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aashrith-007/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aashrith-007/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Aashrith-007/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0867-transpose-matrix](https://github.com/Aashrith-007/Leetcode/tree/master/0867-transpose-matrix) |
 | [1630-arithmetic-subarrays](https://github.com/Aashrith-007/Leetcode/tree/master/1630-arithmetic-subarrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aashrith-007/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Matrix
 |  |
 | ------- |
